@@ -23,8 +23,6 @@ COPY ./src/database_lib/ /database_lib/
 
 RUN pip install /database_lib/
 
-COPY ./docker/web_server/.env /web_server/
-
 COPY ./src/web_server/ /web_server/
 
 COPY --from=ts-build /ts/ts/ /web_server/static/ts/

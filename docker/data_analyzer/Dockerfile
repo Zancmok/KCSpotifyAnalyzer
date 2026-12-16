@@ -12,6 +12,4 @@ COPY ./src/database_lib/ /database_lib/
 
 RUN pip install /database_lib/
 
-COPY ./docker/data_analyzer/.env /data_analyzer/
-
 CMD ["python", "main.py"]

@@ -38,6 +38,8 @@ services:
     build:
       context: .
       dockerfile: docker/web_server/Dockerfile
+    env_file:
+      - ./docker/web_server/.env
     volumes:
       - uploads:/uploads
 
@@ -48,6 +50,8 @@ services:
     build:
       context: .
       dockerfile: docker/data_analyzer/Dockerfile
+    env_file:
+      - ./docker/data_analyzer/.env
     volumes:
       - uploads:/uploads
 
