@@ -1,8 +1,4 @@
 import os
-import dotenv
-
-
-dotenv.load_dotenv()
 
 
 def _load_env(env_variable_name: str) -> str:

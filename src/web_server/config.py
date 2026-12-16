@@ -1,9 +1,5 @@
 import os
 from datetime import timedelta
-import dotenv
-
-
-dotenv.load_dotenv()
 
 
 def _load_env(env_variable_name: str) -> str:
