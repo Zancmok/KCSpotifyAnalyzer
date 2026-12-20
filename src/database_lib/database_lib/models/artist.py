@@ -24,7 +24,8 @@ class Artist(BaseModel):
     )
     spotify_id: Mapped[str] = mapped_column(
         String(32),
-        nullable=False
+        nullable=False,
+        unique=True
     )
     name: Mapped[str] = mapped_column(
         String(128),

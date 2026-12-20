@@ -25,7 +25,8 @@ class Track(BaseModel):
     )
     spotify_id: Mapped[str] = mapped_column(
         String(32),
-        nullable=False
+        nullable=False,
+        unique=True
     )
     album_id: Mapped[int] = mapped_column(
         ForeignKey("album.id")
