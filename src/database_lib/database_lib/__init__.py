@@ -4,7 +4,7 @@ from sqlalchemy.exc import OperationalError
 import sqlalchemy
 from sqlalchemy import Engine, text, URL, CursorResult
 from sqlalchemy.orm import sessionmaker
-from .models.BaseModel import BaseModel
+from .models.base_model import BaseModel
 
 _SQL_ENGINE: Engine | None = None
 _SESSION_FACTORY: sessionmaker | None = None

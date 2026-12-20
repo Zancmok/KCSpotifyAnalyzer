@@ -5,9 +5,9 @@ import pytest
 from sqlalchemy import Engine, create_engine
 from sqlalchemy.orm import sessionmaker
 from sqlalchemy.pool import StaticPool
-from database_lib.models.BaseModel import BaseModel
+from database_lib.models.base_model import BaseModel
 from database_lib.models import User
-from database_lib.repositories.UserRepository import UserRepository
+from database_lib.repositories.user_repository import UserRepository
 
 
 @pytest.fixture

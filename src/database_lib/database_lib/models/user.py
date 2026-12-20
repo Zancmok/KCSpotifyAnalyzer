@@ -1,15 +1,15 @@
-from typing import TYPE_CHECKING, Optional
+from typing import TYPE_CHECKING
 from datetime import datetime
 from sqlalchemy import String, DateTime, func
 from sqlalchemy.orm import Mapped, mapped_column, relationship
-from .BaseModel import BaseModel
+from .base_model import BaseModel
 
 
 if TYPE_CHECKING:
-    from .Friendship import Friendship
-    from .Group import Group
-    from .UserGroup import UserGroup
-    from .Listen import Listen
+    from .friendship import Friendship
+    from .group import Group
+    from .user_group import UserGroup
+    from .listen import Listen
 
 
 class User(BaseModel):
@@ -30,7 +30,7 @@ class User(BaseModel):
         String(128),
         nullable=False
     )
-    image_url: Mapped[Optional[str]] = mapped_column(
+    image_url: Mapped[str | None] = mapped_column(
         String(256),
         nullable=True
     )

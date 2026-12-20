@@ -1,9 +1,13 @@
-from .User import User
-from .Friendship import Friendship
-from .Group import Group
-from .UserGroup import UserGroup
-from .Listen import Listen
-from .Track import Track
+from .user import User
+from .friendship import Friendship
+from .group import Group
+from .user_group import UserGroup
+from .listen import Listen
+from .track import Track
+from .album import Album
+from .artist import Artist
+from .artist_album import ArtistAlbum
+from .artist_track import ArtistTrack
 
 
 __all__ = [
@@ -12,5 +16,9 @@ __all__ = [
     "Group",
     "UserGroup",
     "Listen",
-    "Track"
+    "Track",
+    "Album",
+    "Artist",
+    "ArtistAlbum",
+    "ArtistTrack"
 ]

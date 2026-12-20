@@ -2,12 +2,12 @@ from typing import TYPE_CHECKING
 from datetime import datetime
 from sqlalchemy import String, DateTime, BigInteger, ForeignKey, Integer, Boolean
 from sqlalchemy.orm import Mapped, mapped_column, relationship
-from .BaseModel import BaseModel
+from .base_model import BaseModel
 
 
 if TYPE_CHECKING:
-    from .User import User
-    from .Track import Track
+    from .user import User
+    from .track import Track
 
 
 class Listen(BaseModel):

@@ -1,6 +1,6 @@
 from datetime import datetime
 from database_lib.models import User
-from database_lib.repositories.UserRepository import UserRepository
+from database_lib.repositories import UserRepository
 
 
 def test_get_by_spotify_id_returns_user(

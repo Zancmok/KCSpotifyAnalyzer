@@ -1,6 +1,6 @@
 from datetime import datetime, timezone
 from sqlalchemy import select
-from .BaseRepository import BaseRepository
+from .base_repository import BaseRepository
 from ..models import User
 
 

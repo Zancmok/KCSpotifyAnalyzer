@@ -2,12 +2,12 @@ from typing import TYPE_CHECKING
 from datetime import datetime
 from sqlalchemy import DateTime, func, ForeignKey
 from sqlalchemy.orm import Mapped, mapped_column, relationship
-from .BaseModel import BaseModel
+from .base_model import BaseModel
 
 
 if TYPE_CHECKING:
-    from .User import User
-    from .Group import Group
+    from .user import User
+    from .group import Group
 
 
 class UserGroup(BaseModel):

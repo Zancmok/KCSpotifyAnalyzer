@@ -1,4 +1,4 @@
-from .FriendshipStatus import FriendshipStatus
+from .friendship_status import FriendshipStatus
 
 
 __all__ = [

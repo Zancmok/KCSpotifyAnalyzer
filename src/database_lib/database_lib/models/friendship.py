@@ -2,12 +2,12 @@ from typing import TYPE_CHECKING
 from datetime import datetime
 from sqlalchemy import Enum as SQLEnum, CheckConstraint, UniqueConstraint, ForeignKey, DateTime, func
 from sqlalchemy.orm import Mapped, mapped_column, relationship
-from .BaseModel import BaseModel
-from ..enums.FriendshipStatus import FriendshipStatus
+from .base_model import BaseModel
+from ..enums.friendship_status import FriendshipStatus
 
 
 if TYPE_CHECKING:
-    from .User import User
+    from .user import User
 
 
 class Friendship(BaseModel):
